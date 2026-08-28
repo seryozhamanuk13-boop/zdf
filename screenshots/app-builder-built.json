@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Armenia Transfer",
+      "hasCanvas": false,
+      "bodyTextLen": 2224,
+      "bodyTextHash": "307daf1ad4d8b7dd3ae5de83057573e4977a16f85aef043eb5d215e1bbc76145",
+      "bodyTextPrefix": "Armenia Transfer Направления Как заказать Преимущества RU EN +37",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Armenia Transfer",
+      "hasCanvas": false,
+      "bodyTextLen": 2170,
+      "bodyTextHash": "e1b187bb2c04ba0165efe01d0c580135c6348af6b294840d379a9aea4d392862",
+      "bodyTextPrefix": "Armenia Transfer RU EN ТРАНСФЕРЫ ПО ВСЕЙ АРМЕНИИ К самым красивы",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
